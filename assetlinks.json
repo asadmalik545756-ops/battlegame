@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.asadmalik545756_ops.twa",
+        "sha256_cert_fingerprints": ["4C:B5:0A:CC:F1:34:DF:0C:40:17:8F:6D:17:F9:D5:36:3A:EB:5F:C4:3E:A3:4A:BC:38:01:D0:5A:F6:CC:5E:2D"]
+      }
+    }]
